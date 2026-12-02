@@ -1,0 +1,353 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Public creator profile and credit/plan balance",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "displayName": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "photoURL": { "type": "string", "maxLength": 512 },
+        "bio": { "type": "string", "maxLength": 500 },
+        "planId": { "type": "string", "enum": ["free", "starter", "pro", "studio", "enterprise"] },
+        "creditsBalance": { "type": "number" },
+        "storageUsedBytes": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "displayName", "planId", "creditsBalance", "storageUsedBytes", "createdAt", "updatedAt"]
+    },
+    "UserPrivateAccount": {
+      "title": "UserPrivateAccount",
+      "description": "Private user PII and billing metadata isolated from public reads",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "email": { "type": "string", "maxLength": 180 },
+        "role": { "type": "string", "enum": ["creator", "admin"] },
+        "subscriptionStatus": { "type": "string", "enum": ["active", "trialing", "past_due", "cancelled"] },
+        "billingCycle": { "type": "string", "enum": ["monthly", "yearly"] },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "email", "role", "subscriptionStatus", "billingCycle", "createdAt", "updatedAt"]
+    },
+    "Project": {
+      "title": "Project",
+      "description": "AI movie production project",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "title": { "type": "string", "minLength": 1, "maxLength": 160 },
+        "tagline": { "type": "string", "maxLength": 240 },
+        "prompt": { "type": "string", "maxLength": 4000 },
+        "genre": { "type": "string", "maxLength": 60 },
+        "visualStyle": { "type": "string", "maxLength": 80 },
+        "aspectRatio": { "type": "string", "enum": ["16:9", "9:16", "1:1", "4:3"] },
+        "resolution": { "type": "string", "enum": ["480p", "720p", "1080p"] },
+        "formatType": { "type": "string", "enum": ["short_video", "short_film", "episode", "feature_project"] },
+        "language": { "type": "string", "maxLength": 40 },
+        "status": { "type": "string", "enum": ["draft", "in_production", "rendering", "completed", "archived"] },
+        "visibility": { "type": "string", "enum": ["private", "public"] },
+        "posterUrl": { "type": "string", "maxLength": 1000 },
+        "finalVideoUrl": { "type": "string", "maxLength": 1000 },
+        "estimatedDurationSec": { "type": "number" },
+        "synopsis": { "type": "string", "maxLength": 3000 },
+        "theme": { "type": "string", "maxLength": 500 },
+        "conflict": { "type": "string", "maxLength": 1000 },
+        "actsSummary": { "type": "string", "maxLength": 3000 },
+        "posterPrompt": { "type": "string", "maxLength": 1500 },
+        "deletedAt": { "type": "string", "maxLength": 64 },
+        "likesCount": { "type": "number" },
+        "viewsCount": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "ownerId", "title", "prompt", "genre", "visualStyle", "aspectRatio", "resolution", "formatType", "language", "status", "visibility", "createdAt", "updatedAt"]
+    },
+    "Script": {
+      "title": "Script",
+      "description": "Structured screenplay document for a project",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "projectId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "logline": { "type": "string", "maxLength": 600 },
+        "synopsis": { "type": "string", "maxLength": 4000 },
+        "actsCount": { "type": "number" },
+        "screenplayText": { "type": "string", "maxLength": 60000 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "projectId", "ownerId", "logline", "synopsis", "actsCount", "screenplayText", "createdAt", "updatedAt"]
+    },
+    "Character": {
+      "title": "Character",
+      "description": "Character identity record for consistency across scenes",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "projectId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "name": { "type": "string", "minLength": 1, "maxLength": 100 },
+        "role": { "type": "string", "maxLength": 60 },
+        "ageDescription": { "type": "string", "maxLength": 80 },
+        "appearance": { "type": "string", "maxLength": 800 },
+        "hairAndClothing": { "type": "string", "maxLength": 600 },
+        "personality": { "type": "string", "maxLength": 600 },
+        "biography": { "type": "string", "maxLength": 1200 },
+        "voiceProfile": { "type": "string", "maxLength": 400 },
+        "voiceName": { "type": "string", "maxLength": 40 },
+        "accent": { "type": "string", "maxLength": 60 },
+        "colorPalette": { "type": "string", "maxLength": 200 },
+        "identityPrompt": { "type": "string", "maxLength": 1500 },
+        "referenceImageUrl": { "type": "string", "maxLength": 1000 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "projectId", "ownerId", "name", "role", "appearance", "voiceName", "identityPrompt", "createdAt", "updatedAt"]
+    },
+    "Scene": {
+      "title": "Scene",
+      "description": "Storyboard and video generation scene shot",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "projectId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "orderIndex": { "type": "number" },
+        "title": { "type": "string", "minLength": 1, "maxLength": 160 },
+        "location": { "type": "string", "maxLength": 160 },
+        "charactersSummary": { "type": "string", "maxLength": 400 },
+        "lighting": { "type": "string", "maxLength": 200 },
+        "mood": { "type": "string", "maxLength": 120 },
+        "cameraAngle": { "type": "string", "maxLength": 120 },
+        "cameraMovement": { "type": "string", "maxLength": 120 },
+        "shotType": { "type": "string", "maxLength": 100 },
+        "dialogue": { "type": "string", "maxLength": 2000 },
+        "action": { "type": "string", "maxLength": 2000 },
+        "durationSec": { "type": "number" },
+        "visualPrompt": { "type": "string", "maxLength": 2000 },
+        "audioRequirements": { "type": "string", "maxLength": 500 },
+        "storyboardImageUrl": { "type": "string", "maxLength": 1000 },
+        "videoUrl": { "type": "string", "maxLength": 1000 },
+        "voiceAudioUrl": { "type": "string", "maxLength": 1000 },
+        "status": { "type": "string", "enum": ["planned", "storyboarded", "generating", "completed", "failed"] },
+        "approved": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "projectId", "ownerId", "orderIndex", "title", "durationSec", "visualPrompt", "status", "approved", "createdAt", "updatedAt"]
+    },
+    "Timeline": {
+      "title": "Timeline",
+      "description": "Video editor timeline clips, audio tracks, and subtitles",
+      "type": "object",
+      "properties": {
+        "projectId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "clips": { "type": "array" },
+        "subtitles": { "type": "array" },
+        "musicUrl": { "type": "string", "maxLength": 1000 },
+        "musicTitle": { "type": "string", "maxLength": 200 },
+        "sfxUrl": { "type": "string", "maxLength": 1000 },
+        "sfxTitle": { "type": "string", "maxLength": 200 },
+        "exportFormat": { "type": "string", "enum": ["mp4", "webm"] },
+        "exportResolution": { "type": "string", "enum": ["480p", "720p", "1080p"] },
+        "burnSubtitles": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["projectId", "ownerId", "clips", "subtitles", "createdAt", "updatedAt"]
+    },
+    "GenerationJob": {
+      "title": "GenerationJob",
+      "description": "Tracked AI generation or FFmpeg rendering job",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "projectId": { "type": "string", "maxLength": 128 },
+        "sceneId": { "type": "string", "maxLength": 128 },
+        "type": { "type": "string", "enum": ["concept", "script", "character_image", "storyboard_image", "video", "voice", "music", "sfx", "render", "trailer"] },
+        "provider": { "type": "string", "maxLength": 60 },
+        "model": { "type": "string", "maxLength": 80 },
+        "providerJobId": { "type": "string", "maxLength": 200 },
+        "status": { "type": "string", "enum": ["pending", "queued", "processing", "completed", "failed", "cancelled"] },
+        "creditsReserved": { "type": "number" },
+        "creditsCharged": { "type": "number" },
+        "outputUrl": { "type": "string", "maxLength": 1000 },
+        "errorMessage": { "type": "string", "maxLength": 1000 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "ownerId", "type", "provider", "model", "status", "creditsReserved", "creditsCharged", "createdAt", "updatedAt"]
+    },
+    "MediaAsset": {
+      "title": "MediaAsset",
+      "description": "Stored image, video, audio, or final render asset",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "projectId": { "type": "string", "maxLength": 128 },
+        "kind": { "type": "string", "enum": ["image", "video", "audio", "render"] },
+        "title": { "type": "string", "maxLength": 160 },
+        "mimeType": { "type": "string", "maxLength": 80 },
+        "url": { "type": "string", "maxLength": 1000 },
+        "sizeBytes": { "type": "number" },
+        "durationSec": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "ownerId", "kind", "title", "mimeType", "url", "sizeBytes", "createdAt"]
+    },
+    "CreditTransaction": {
+      "title": "CreditTransaction",
+      "description": "Credit ledger transaction",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "userId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "type": { "type": "string", "enum": ["grant", "reserve", "deduct", "refund", "subscription"] },
+        "amount": { "type": "number" },
+        "balanceAfter": { "type": "number" },
+        "description": { "type": "string", "maxLength": 300 },
+        "jobId": { "type": "string", "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "userId", "type", "amount", "balanceAfter", "description", "createdAt"]
+    },
+    "Notification": {
+      "title": "Notification",
+      "description": "In-app production notification",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "userId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "title": { "type": "string", "maxLength": 140 },
+        "message": { "type": "string", "maxLength": 500 },
+        "category": { "type": "string", "enum": ["script", "video", "render", "credits", "community", "system"] },
+        "read": { "type": "boolean" },
+        "projectId": { "type": "string", "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "userId", "title", "message", "category", "read", "createdAt"]
+    },
+    "PublicMovie": {
+      "title": "PublicMovie",
+      "description": "Publicly published movie in Community Explore",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "projectId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "creatorName": { "type": "string", "maxLength": 100 },
+        "title": { "type": "string", "maxLength": 160 },
+        "tagline": { "type": "string", "maxLength": 240 },
+        "synopsis": { "type": "string", "maxLength": 2000 },
+        "genre": { "type": "string", "maxLength": 60 },
+        "visualStyle": { "type": "string", "maxLength": 80 },
+        "aspectRatio": { "type": "string", "maxLength": 20 },
+        "posterUrl": { "type": "string", "maxLength": 1000 },
+        "videoUrl": { "type": "string", "maxLength": 1000 },
+        "durationSec": { "type": "number" },
+        "likesCount": { "type": "number" },
+        "commentsCount": { "type": "number" },
+        "publishedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "projectId", "ownerId", "creatorName", "title", "genre", "likesCount", "commentsCount", "publishedAt"]
+    },
+    "SupportTicket": {
+      "title": "SupportTicket",
+      "description": "Customer support inquiry or ticket",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "userId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "subject": { "type": "string", "maxLength": 160 },
+        "category": { "type": "string", "maxLength": 60 },
+        "message": { "type": "string", "maxLength": 2000 },
+        "status": { "type": "string", "enum": ["open", "in_progress", "resolved"] },
+        "adminReply": { "type": "string", "maxLength": 2000 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "userId", "subject", "category", "message", "status", "createdAt", "updatedAt"]
+    },
+    "ContentReport": {
+      "title": "ContentReport",
+      "description": "Moderation or copyright report",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "reporterId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "movieId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "reason": { "type": "string", "maxLength": 120 },
+        "details": { "type": "string", "maxLength": 1000 },
+        "status": { "type": "string", "enum": ["pending", "reviewed", "dismissed"] },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "reporterId", "movieId", "reason", "status", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Public creator profiles and credit balances"
+    },
+    "/users/{userId}/private/{docId}": {
+      "schema": { "$ref": "#/entities/UserPrivateAccount" },
+      "description": "Isolated PII account data"
+    },
+    "/projects/{projectId}": {
+      "schema": { "$ref": "#/entities/Project" },
+      "description": "Movie production projects"
+    },
+    "/projects/{projectId}/scripts/{scriptId}": {
+      "schema": { "$ref": "#/entities/Script" },
+      "description": "Screenplay documents"
+    },
+    "/projects/{projectId}/characters/{characterId}": {
+      "schema": { "$ref": "#/entities/Character" },
+      "description": "Character consistency records"
+    },
+    "/projects/{projectId}/scenes/{sceneId}": {
+      "schema": { "$ref": "#/entities/Scene" },
+      "description": "Scenes and storyboard shots"
+    },
+    "/projects/{projectId}/timeline/{timelineId}": {
+      "schema": { "$ref": "#/entities/Timeline" },
+      "description": "Video editor timeline state"
+    },
+    "/generationJobs/{jobId}": {
+      "schema": { "$ref": "#/entities/GenerationJob" },
+      "description": "AI generation and rendering jobs"
+    },
+    "/mediaAssets/{assetId}": {
+      "schema": { "$ref": "#/entities/MediaAsset" },
+      "description": "Generated and uploaded media assets"
+    },
+    "/creditTransactions/{txId}": {
+      "schema": { "$ref": "#/entities/CreditTransaction" },
+      "description": "Credit ledger entries"
+    },
+    "/notifications/{notifId}": {
+      "schema": { "$ref": "#/entities/Notification" },
+      "description": "User production notifications"
+    },
+    "/publicMovies/{movieId}": {
+      "schema": { "$ref": "#/entities/PublicMovie" },
+      "description": "Community public movie showcase"
+    },
+    "/supportTickets/{ticketId}": {
+      "schema": { "$ref": "#/entities/SupportTicket" },
+      "description": "User support tickets"
+    },
+    "/contentReports/{reportId}": {
+      "schema": { "$ref": "#/entities/ContentReport" },
+      "description": "Community moderation reports"
+    }
+  }
+}

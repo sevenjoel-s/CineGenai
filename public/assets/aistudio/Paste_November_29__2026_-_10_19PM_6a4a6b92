@@ -1,0 +1,1391 @@
+# MASTER DEVELOPMENT PROMPT — CINEGEN AI
+
+## 1. PROJECT IDENTITY
+
+**Project Name:** CineGen AI  
+**Product Type:** Full-Stack AI Movie & Film Generation SaaS Platform  
+**Tagline:** Imagine. Create. Direct.  
+**Main Purpose:** Turn text ideas into complete AI-generated movies, animated films, short films, trailers, and cinematic videos.
+
+Build CineGen AI as a real, production-oriented AI movie creation platform. It must be a functional web application with a real frontend, backend, database, authentication, AI integrations, media storage, video processing, user dashboard, subscription system, and administration tools.
+
+Do not create only a landing page, static prototype, or collection of non-functional buttons.
+
+The platform should allow beginners, filmmakers, content creators, studios, and businesses to create cinematic content using AI.
+
+## 2. MAIN PRODUCT VISION
+
+A user should be able to enter an idea such as:
+
+"Create a science-fiction movie about humans discovering an ancient alien civilization beneath Antarctica."
+
+CineGen AI should guide the user through an automated production process:
+
+1. Understand and improve the user's prompt.
+2. Generate the movie concept and title.
+3. Create the story and screenplay.
+4. Generate the characters and character reference images.
+5. Divide the screenplay into scenes and shots.
+6. Generate visual references and storyboards.
+7. Generate video clips using a real video-generation provider.
+8. Generate character dialogue and voiceovers.
+9. Generate background music and sound effects.
+10. Create subtitles and translations.
+11. Assemble scenes into an editable timeline.
+12. Render the final movie.
+13. Save the movie to the user's library.
+14. Allow the user to preview, download, and share it.
+
+Support short films first. Design the architecture to support longer productions through multiple scenes, clips, rendering jobs, and resumable workflows.
+
+Do not promise instant 90-minute generation. Long-form production must be divided into manageable scenes and generated in stages, with transparent time, credit, and cost estimates.
+
+## 3. BRAND IDENTITY AND DESIGN SYSTEM
+
+Use the following CineGen AI brand identity:
+
+- Cine Blue: #0066FF
+- AI Purple: #8A2BE2
+- Neon Pink: #FF2D9B
+- Tech Cyan: #00E6FF
+- Dark Navy: #0B0F2D
+- Pure White: #FFFFFF
+
+**Design direction:**
+- Premium cinematic dark interface.
+- Luxury glassmorphism used selectively.
+- Deep navy backgrounds.
+- Blue, purple, cyan, and pink accent gradients.
+- Professional movie artwork and large cinematic previews.
+- Smooth transitions and subtle motion effects.
+- Beautiful typography and clear visual hierarchy.
+- Responsive desktop, tablet, and mobile layouts.
+- Accessible contrast and keyboard navigation.
+- Light loading states, skeletons, and useful error messages.
+
+Create a consistent design system with reusable components, buttons, cards, forms, modals, navigation, notifications, and layouts.
+
+Avoid excessive glowing effects, clutter, and distracting animations.
+
+## 4. WEBSITE STRUCTURE
+
+Create these public pages:
+
+- Home
+- Features
+- How It Works
+- AI Movie Generator
+- AI Animation Generator
+- AI Video Editor
+- Explore Movies
+- Templates
+- Pricing
+- About
+- Contact
+- Help Center
+- Documentation
+- Privacy Policy
+- Terms of Service
+- Refund Policy
+- Login
+- Register
+- Forgot Password
+
+Create authenticated application pages:
+
+- User Dashboard
+- Create New Movie
+- Movie Production Studio
+- Script Editor
+- Character Studio
+- Storyboard Studio
+- Scene Generator
+- Video Editor
+- Audio Studio
+- Subtitle Studio
+- Translation Studio
+- Movie Library
+- Downloads
+- Favorites
+- Community
+- Notifications
+- Credits and Billing
+- Account Settings
+
+Create a protected administration area.
+
+## 5. HOMEPAGE
+
+Design a world-class cinematic landing page.
+
+### Navigation
+
+Include:
+- CineGen AI logo.
+- Home.
+- Features.
+- Explore.
+- Pricing.
+- Community.
+- Sign In.
+- Get Started.
+- User profile menu after authentication.
+
+### Hero Section
+
+Headline:
+
+"Create Your Own Movies with AI"
+
+Subtitle:
+
+"Transform your imagination into cinematic movies, animated films, trailers, and short videos with the power of AI."
+
+Primary button: Create Your Movie
+
+Secondary button: Explore Movies
+
+Add a beautiful cinematic background with original visual artwork, subtle motion, and a live product preview.
+
+### Homepage Sections
+
+1. Cinematic hero section.
+2. Interactive movie-generation demonstration.
+3. Featured AI-generated movies.
+4. How CineGen AI works.
+5. Text-to-movie feature showcase.
+6. Script-to-scene showcase.
+7. AI character creator.
+8. AI animation showcase.
+9. AI voice and music generation.
+10. AI video editing showcase.
+11. Popular movie genres.
+12. Trending creator projects.
+13. Customer testimonials.
+14. Pricing plans.
+15. Frequently asked questions.
+16. Final call to action.
+17. Complete footer.
+
+Use genuine generated sample content or clearly labeled demo content. Never present sample movies as real user-generated productions.
+
+## 6. AI MOVIE CREATION STUDIO
+
+This is the central feature of CineGen AI.
+
+Create an intuitive multi-step movie creation workflow.
+
+### Step 1: Enter Movie Idea
+
+Provide a large prompt editor.
+
+Users can describe:
+- Movie concept.
+- Story.
+- Main characters.
+- Setting.
+- Genre.
+- Visual appearance.
+- Mood.
+- Desired runtime.
+- Target audience.
+
+Include prompt improvement using an AI language model.
+
+Provide example prompts and reusable templates.
+
+### Step 2: Configure Movie
+
+Allow users to select:
+
+**Genres**
+- Action.
+- Adventure.
+- Science Fiction.
+- Fantasy.
+- Horror.
+- Thriller.
+- Romance.
+- Comedy.
+- Drama.
+- Mystery.
+- Documentary.
+- Animation.
+- Historical.
+- Educational.
+- Superhero.
+- Musical.
+
+**Visual Styles**
+- Photorealistic.
+- Cinematic live action.
+- 3D animation.
+- Anime-inspired.
+- Cartoon.
+- Fantasy.
+- Cyberpunk.
+- Stop motion.
+- Documentary.
+- Stylized illustration.
+
+Respect the terms and usage policies of each connected image and video provider. Do not promise exact imitation of protected studio styles or living artists.
+
+**Production Settings**
+- Short video.
+- Short film.
+- Episode.
+- Feature-length project.
+- Landscape 16:9.
+- Portrait 9:16.
+- Square 1:1.
+- Custom aspect ratio.
+- Target resolution.
+- Language.
+- Narration preference.
+- Music preference.
+- Subtitle preference.
+
+Show estimated credits and generation costs before users confirm.
+
+### Step 3: Generate Movie Concept
+
+AI generates:
+- Movie title.
+- Tagline.
+- Synopsis.
+- Genre.
+- Target runtime.
+- Theme.
+- Main conflict.
+- Story summary.
+- Beginning, middle, and ending.
+- Movie poster prompt.
+
+Allow the user to edit and regenerate.
+
+### Step 4: Generate Screenplay
+
+Generate a structured screenplay containing:
+- Title page.
+- Logline.
+- Synopsis.
+- Acts.
+- Scenes.
+- Locations.
+- Scene descriptions.
+- Character dialogue.
+- Action directions.
+- Emotions.
+- Camera directions.
+- Transitions.
+- Estimated scene duration.
+
+Provide an editable screenplay editor.
+
+Allow the user to regenerate individual scenes without replacing the entire script.
+
+### Step 5: Generate Characters
+
+Create a dedicated Character Studio.
+
+Each character should contain:
+- Character name.
+- Role.
+- Age description.
+- Appearance.
+- Face description.
+- Hair and clothing.
+- Body characteristics.
+- Personality.
+- Biography.
+- Voice profile.
+- Accent and language.
+- Emotional range.
+- Character reference images.
+
+Support:
+- Main hero.
+- Villain.
+- Supporting characters.
+- Narrators.
+- Animals.
+- Robots.
+- Fantasy creatures.
+- Aliens.
+
+### Character Consistency Engine
+
+Create a reusable character identity record.
+
+Store:
+- Character reference images.
+- Visual descriptions.
+- Clothing details.
+- Color palette.
+- Voice settings.
+- Approved variations.
+- Character identity prompt.
+
+Reuse character references in later scenes where the selected generation provider supports reference images or identity conditioning.
+
+Do not guarantee perfect consistency across different models. Provide tools to review, correct, and regenerate inconsistent scenes.
+
+### Step 6: Storyboard and Scene Planning
+
+Automatically divide the screenplay into scenes and shots.
+
+Each scene should contain:
+- Scene number.
+- Scene title.
+- Location.
+- Characters.
+- Environment.
+- Lighting.
+- Mood.
+- Camera angle.
+- Camera movement.
+- Shot type.
+- Dialogue.
+- Action.
+- Duration.
+- Visual prompt.
+- Audio requirements.
+
+Allow users to:
+- Add scenes.
+- Delete scenes.
+- Reorder scenes.
+- Edit shot descriptions.
+- Approve storyboards.
+- Regenerate selected shots.
+
+## 7. AI IMAGE GENERATION
+
+Build an image-generation module for:
+
+- Movie posters.
+- Character portraits.
+- Character reference sheets.
+- Storyboards.
+- Scene backgrounds.
+- Locations.
+- Props.
+- Vehicles.
+- Buildings.
+- Creatures.
+- Environments.
+- Movie thumbnails.
+- Promotional artwork.
+
+Include:
+- Prompt editor.
+- Aspect ratio controls.
+- Image quality settings.
+- Reference image upload.
+- Regenerate.
+- Variations.
+- Download.
+- Save to project.
+- Image history.
+
+Use an actual connected image-generation API. Do not simulate generated images with static placeholders.
+
+## 8. REAL AI VIDEO GENERATION ENGINE
+
+This is a critical part of the application.
+
+Create a provider-independent video-generation service.
+
+The platform must integrate with an actual video-generation API that supports the selected generation capabilities.
+
+The backend should support:
+- Text-to-video.
+- Image-to-video.
+- Reference-image-to-video when supported.
+- Scene generation.
+- Camera movement.
+- Motion descriptions.
+- Duration selection.
+- Aspect ratio selection.
+- Available resolution selection.
+- Generation status.
+- Generated video retrieval.
+- Failed generation handling.
+- Retry.
+
+Create a provider adapter architecture so additional video providers can be added without rewriting the entire application.
+
+Do not assume every provider supports every feature. Check provider documentation and capabilities before enabling each setting.
+
+### Video Generation Workflow
+
+1. Receive approved scene prompt.
+2. Validate the request and available credits.
+3. Submit the generation request to the provider.
+4. Store the provider job ID.
+5. Track progress through webhooks or status polling.
+6. Retrieve completed video assets.
+7. Store the video in secure object storage.
+8. Update the project scene.
+9. Notify the user.
+10. Allow preview and editing.
+
+Use background jobs and queues for long-running operations.
+
+Support:
+- Pending.
+- Queued.
+- Processing.
+- Completed.
+- Failed.
+- Cancelled.
+
+Implement retry rules, timeouts, provider error handling, and resumable jobs.
+
+Never display a fake completed movie when the provider has not returned a real video.
+
+## 9. AI VOICE AND DIALOGUE STUDIO
+
+Generate voiceovers and dialogue using an actual speech-generation provider.
+
+Features:
+- Male and female voice options.
+- Different age and character voice profiles.
+- Narrator voices.
+- Emotional delivery.
+- Adjustable speed.
+- Adjustable pitch where supported.
+- Multiple languages.
+- Dialogue generation.
+- Voice preview.
+- Audio regeneration.
+- Audio download.
+- Voice assignment per character.
+
+Support voice cloning only where the provider permits it and the user has documented consent from the voice owner.
+
+Do not clone or impersonate real people without authorization.
+
+## 10. AI MUSIC GENERATION
+
+Build an AI Music Studio.
+
+Generate:
+- Cinematic background music.
+- Action music.
+- Romance music.
+- Horror music.
+- Suspense music.
+- Fantasy music.
+- Emotional music.
+- Documentary music.
+- Trailer music.
+- Ending credits music.
+
+Controls:
+- Mood.
+- Genre.
+- Tempo.
+- Duration.
+- Instrumentation.
+- Intensity.
+- Music prompt.
+- Generate.
+- Preview.
+- Regenerate.
+- Save to project.
+
+Use a real music-generation integration and clearly display applicable commercial-use and licensing restrictions.
+
+## 11. AI SOUND EFFECTS
+
+Generate or retrieve licensed sound effects for:
+- Rain.
+- Wind.
+- Thunder.
+- Fire.
+- Explosions.
+- Footsteps.
+- Doors.
+- Cars.
+- Animals.
+- Spaceships.
+- Magic.
+- Environmental ambience.
+- Mechanical sounds.
+
+Allow users to add, remove, position, preview, and adjust audio levels.
+
+## 12. PROFESSIONAL AI VIDEO EDITOR
+
+Build a functional browser-based video editing workspace.
+
+### Editor Layout
+
+- Media library panel.
+- Video preview monitor.
+- Timeline.
+- Scene list.
+- Audio tracks.
+- Subtitle tracks.
+- Properties panel.
+- Export controls.
+
+### Editing Features
+
+- Add clips.
+- Remove clips.
+- Reorder clips.
+- Trim clips.
+- Split clips.
+- Adjust clip duration.
+- Add transitions.
+- Add text.
+- Add subtitles.
+- Add music.
+- Add sound effects.
+- Adjust volume.
+- Fade in and fade out.
+- Adjust playback speed where supported.
+- Crop and resize.
+- Change aspect ratio.
+- Apply supported visual effects.
+- Preview edits.
+
+### Advanced Features
+
+- Color grading.
+- Brightness and contrast.
+- Saturation.
+- Blur.
+- Zoom.
+- Camera shake.
+- Motion effects.
+- Cinematic filters.
+- Overlay tracks.
+- Title sequences.
+- End credits.
+
+Only expose effects that the actual rendering engine can process.
+
+Save editing state and timeline changes automatically.
+
+## 13. VIDEO RENDERING AND EXPORT ENGINE
+
+Use a real rendering pipeline, such as FFmpeg-based processing workers, to assemble the final output.
+
+Support formats only when the actual rendering system can produce them.
+
+Initial export formats:
+- MP4.
+- WebM.
+
+Additional formats may include MOV, GIF, or other supported formats when properly implemented.
+
+Resolution options should depend on source quality, rendering capacity, and provider support:
+- 480p.
+- 720p.
+- 1080p.
+- 4K where supported.
+
+Do not advertise 8K, HDR, or other advanced output as available unless the complete pipeline genuinely supports it.
+
+Aspect ratios:
+- 16:9.
+- 9:16.
+- 1:1.
+- Custom supported dimensions.
+
+Rendering features:
+- Scene concatenation.
+- Transitions.
+- Audio mixing.
+- Subtitle embedding.
+- Title cards.
+- Credits.
+- Thumbnail generation.
+- Video compression.
+- Export progress.
+- Cancel rendering.
+- Retry failed rendering.
+
+Store completed exports securely and allow authorized downloads.
+
+## 14. SUBTITLE AND TRANSLATION STUDIO
+
+Generate subtitles from dialogue and audio.
+
+Features:
+- Automatic subtitle creation.
+- Editable subtitle text.
+- Timing adjustments.
+- Subtitle styling.
+- Multiple languages.
+- Translation.
+- Export SRT.
+- Export VTT.
+- Burn subtitles into video.
+
+Use speech-to-text and translation services where necessary.
+
+Do not claim support for 100+ languages until the connected services actually support them at the required quality.
+
+## 15. AI TRAILER GENERATOR
+
+Create a trailer-generation tool.
+
+Users can select:
+- 15-second teaser.
+- 30-second trailer.
+- 60-second trailer.
+- 90-second trailer.
+- Custom supported duration.
+
+AI should select suitable scenes, create a trailer sequence, and generate or assign music, titles, and subtitles.
+
+Allow manual editing before final rendering.
+
+Create formats for:
+- YouTube.
+- TikTok.
+- Instagram Reels.
+- Facebook.
+- General promotional use.
+
+## 16. AI THUMBNAIL AND POSTER GENERATOR
+
+Generate:
+- Movie posters.
+- YouTube thumbnails.
+- Social media posters.
+- Movie covers.
+- Promotional banners.
+- Episode artwork.
+
+Include text placement, editable titles, image variations, aspect ratios, and download controls.
+
+## 17. AI MOVIE ASSISTANT
+
+Create a conversational AI assistant inside the production studio.
+
+The assistant should help with:
+- Improving prompts.
+- Writing stories.
+- Improving screenplays.
+- Creating characters.
+- Improving dialogue.
+- Fixing continuity problems.
+- Creating scene descriptions.
+- Suggesting camera angles.
+- Improving story pacing.
+- Suggesting music.
+- Translating scripts.
+- Explaining production errors.
+
+The assistant should understand the current project and only modify content after user confirmation when the change is substantial.
+
+## 18. USER DASHBOARD
+
+Create a complete dashboard with:
+
+- Welcome section.
+- Create New Movie button.
+- Recent projects.
+- Movie production status.
+- Project thumbnails.
+- Saved movies.
+- Recent generations.
+- Available credits.
+- Subscription plan.
+- Storage usage.
+- Notifications.
+- Quick actions.
+- Usage statistics.
+
+### Project Management
+
+Users can:
+- Create projects.
+- Rename projects.
+- Duplicate projects.
+- Archive projects.
+- Delete projects.
+- Restore eligible deleted projects.
+- Open projects.
+- Manage scenes.
+- Manage media.
+- View generation history.
+- Download exports.
+
+Autosave project changes and clearly indicate save status.
+
+## 19. MOVIE LIBRARY AND COMMUNITY
+
+Build a community platform where users can choose whether to publish a movie publicly or keep it private.
+
+Public features:
+- Explore movies.
+- Trending movies.
+- Latest movies.
+- Featured creators.
+- Search.
+- Genre filters.
+- Movie detail pages.
+- Like.
+- Comment.
+- Share.
+- Follow creators.
+- Report content.
+
+Creator profiles should include published movies, biography, and public activity.
+
+Private projects must never appear in public search or galleries.
+
+Add moderation, reporting, and copyright complaint workflows.
+
+## 20. AUTHENTICATION AND USER ACCOUNTS
+
+Implement real authentication.
+
+Support:
+- Email registration.
+- Email login.
+- Password reset.
+- Email verification.
+- Google OAuth.
+- Apple OAuth when configured.
+- Microsoft OAuth when configured.
+- Optional GitHub OAuth.
+- Two-factor authentication where supported.
+- Session management.
+- Logout.
+- Account deletion.
+
+Use secure, established authentication libraries or providers.
+
+Never store plaintext passwords.
+
+## 21. SUBSCRIPTIONS AND CREDIT SYSTEM
+
+Create subscription plans with configurable limits.
+
+Suggested plans:
+
+### Free
+- Limited monthly credits.
+- Limited project storage.
+- Basic generation access.
+- Watermarked exports if configured.
+
+### Starter
+- More monthly credits.
+- More storage.
+- Standard generation access.
+- Higher export limits.
+
+### Pro
+- Higher generation limits.
+- Advanced editing.
+- Priority queue where available.
+- Higher export quality where supported.
+
+### Studio
+- Team collaboration.
+- Shared projects.
+- Larger credit allocation.
+- Team asset library.
+
+### Enterprise
+- Custom pricing.
+- Custom usage limits.
+- Team management.
+- Support agreements.
+- Enterprise integrations.
+
+Include monthly and yearly billing.
+
+Build a configurable credit system:
+- Display credit balance.
+- Estimate generation cost.
+- Reserve credits for jobs.
+- Deduct credits according to actual usage and configured policy.
+- Release reserved credits when eligible jobs fail or are cancelled.
+- Show transaction history.
+- Prevent duplicate deductions.
+- Allow administrators to grant or adjust credits with audit records.
+
+Never create fake credit balances or fake payment confirmations.
+
+## 22. PAYMENT INTEGRATION
+
+Create a payment-provider adapter architecture.
+
+Potential providers:
+- Stripe.
+- PayPal.
+- Other supported regional payment providers.
+
+Support card payments and mobile or local payment methods where a suitable provider and merchant account are available.
+
+Include:
+- Checkout.
+- Subscription creation.
+- Plan upgrades.
+- Plan downgrades.
+- Cancellation.
+- Renewal.
+- Payment history.
+- Receipts.
+- Failed payment handling.
+- Refund workflow.
+- Webhook verification.
+
+Never store raw card details.
+
+Do not assume Stripe, PayPal, Apple Pay, or Google Pay are available for every business location. Verify eligibility, merchant onboarding requirements, and local payment options before enabling them.
+
+## 23. ADMIN DASHBOARD
+
+Build a protected admin dashboard with role-based permissions.
+
+### Admin Overview
+- Total users.
+- Active users.
+- New registrations.
+- Total projects.
+- Video generation volume.
+- Rendering jobs.
+- Failed jobs.
+- Storage consumption.
+- Revenue.
+- Subscription statistics.
+- Credit usage.
+
+### User Management
+- Search users.
+- View account status.
+- Suspend users.
+- Restore users.
+- Review subscription status.
+- Manage credits.
+- View support history.
+
+### AI Provider Management
+- Configure provider integrations.
+- Configure models.
+- Enable or disable providers.
+- View service health.
+- Monitor API errors.
+- Monitor usage and costs.
+- Configure rate limits.
+- Configure generation defaults.
+
+### Job Management
+- View generation queues.
+- View processing jobs.
+- View failed jobs.
+- Retry eligible jobs.
+- Cancel eligible jobs.
+- Inspect rendering errors.
+
+### Additional Administration
+- Subscription management.
+- Payment records.
+- Coupon management.
+- Reports and moderation.
+- Community management.
+- Support tickets.
+- Homepage content management.
+- FAQ management.
+- System settings.
+- Audit logs.
+
+Never expose secret provider credentials in the browser or ordinary admin pages.
+
+## 24. DATABASE DESIGN
+
+Use PostgreSQL as the main database and Prisma ORM.
+
+Create well-structured tables or models for:
+
+- Users.
+- UserProfiles.
+- Sessions.
+- Roles.
+- Permissions.
+- Projects.
+- Movies.
+- Scripts.
+- Acts.
+- Scenes.
+- Shots.
+- Characters.
+- CharacterReferences.
+- Storyboards.
+- MediaAssets.
+- Images.
+- Videos.
+- AudioAssets.
+- Subtitles.
+- Timelines.
+- TimelineTracks.
+- TimelineClips.
+- GenerationJobs.
+- ProviderJobs.
+- AIProviders.
+- AIModels.
+- CreditAccounts.
+- CreditTransactions.
+- SubscriptionPlans.
+- Subscriptions.
+- Payments.
+- Invoices.
+- Downloads.
+- Favorites.
+- Comments.
+- Likes.
+- Followers.
+- Notifications.
+- Reports.
+- SupportTickets.
+- AdminAuditLogs.
+
+Use appropriate indexes, foreign keys, validation, ownership rules, timestamps, and deletion policies.
+
+Users must only access resources they own or resources explicitly shared with them.
+
+## 25. BACKEND ARCHITECTURE
+
+Use a modular backend.
+
+Recommended stack:
+
+**Frontend**
+- Next.js.
+- React.
+- TypeScript.
+- Tailwind CSS.
+- Framer Motion.
+
+**Backend**
+- Node.js.
+- NestJS or a well-structured Next.js backend.
+- Python FastAPI for AI orchestration or media services where appropriate.
+
+**Database**
+- PostgreSQL.
+- Prisma ORM.
+
+**Queue**
+- Redis.
+- BullMQ or an equivalent background job system.
+
+**Media Processing**
+- FFmpeg workers.
+- Video composition service.
+- Audio processing service.
+- Thumbnail generation.
+
+**Storage**
+- S3-compatible object storage.
+- Secure signed URLs.
+- CDN delivery.
+
+Do not build multiple backend frameworks unnecessarily. Select one primary backend architecture and use additional services only where they provide a clear benefit.
+
+## 26. AI SERVICE ARCHITECTURE
+
+Use separate adapters for each AI capability.
+
+### Language Model
+For:
+- Story generation.
+- Screenplay generation.
+- Character creation.
+- Scene planning.
+- Dialogue.
+- Prompt improvement.
+- Production assistance.
+
+### Image Model
+For:
+- Posters.
+- Character images.
+- Storyboards.
+- Environments.
+- Scene references.
+
+### Video Model
+For:
+- Text-to-video.
+- Image-to-video.
+- Cinematic scene generation.
+
+### Speech Model
+For:
+- Character dialogue.
+- Narration.
+- Voiceovers.
+
+### Speech Recognition
+For:
+- Transcription.
+- Subtitle timing.
+
+### Music and Sound Model
+For:
+- Music.
+- Sound effects.
+
+Create a configuration system for providers, model names, API endpoints, feature support, limits, and cost estimates.
+
+Use Gemini or another compatible language model for story and screenplay generation where configured. A language model is not a substitute for a video-generation service.
+
+Do not invent API endpoints or assume an API exists. Follow the selected provider's actual documentation.
+
+## 27. MEDIA STORAGE AND PROCESSING
+
+Implement:
+- Secure uploads.
+- File validation.
+- File-size limits.
+- MIME-type verification.
+- Asset ownership.
+- Private storage by default.
+- Signed download URLs.
+- Thumbnail creation.
+- Media metadata.
+- Storage quotas.
+- Cleanup of abandoned temporary files.
+- Backup strategy.
+
+Use asynchronous processing for large files and video renders.
+
+## 28. SECURITY AND PRIVACY
+
+Implement:
+- HTTPS.
+- Secure authentication.
+- Authorization checks.
+- Role-based access control.
+- Input validation.
+- Output validation.
+- Rate limiting.
+- CSRF protection where applicable.
+- XSS protection.
+- SQL injection protection.
+- Secure HTTP headers.
+- Encryption in transit.
+- Encryption at rest where supported.
+- Secret management.
+- API key protection.
+- Webhook signature validation.
+- Audit logging.
+- Backup and recovery.
+- Account deletion.
+- Privacy controls.
+
+Store API keys on the server using environment variables or a secure secrets manager.
+
+Never place secret API keys in frontend JavaScript, public repositories, or client-side configuration.
+
+Add content moderation and safeguards for harmful, deceptive, non-consensual, or unauthorized content generation.
+
+Provide clear copyright, licensing, consent, and ownership information for generated media.
+
+## 29. PERFORMANCE AND SCALABILITY
+
+Implement:
+- Responsive layouts.
+- Lazy loading.
+- Image optimization.
+- Video streaming where supported.
+- CDN delivery.
+- Database indexing.
+- Caching.
+- Background processing.
+- Queue concurrency controls.
+- Retry and backoff policies.
+- Job prioritization.
+- Storage lifecycle management.
+- Monitoring.
+- Error reporting.
+
+The application must remain usable while generation and rendering jobs run in the background.
+
+Do not block normal user navigation while a movie is processing.
+
+## 30. NOTIFICATIONS
+
+Create an in-app notification center.
+
+Notify users when:
+- A movie script is ready.
+- Storyboards are ready.
+- A video generation completes.
+- A generation fails.
+- A render completes.
+- An export is ready.
+- Credits are running low.
+- A subscription changes.
+- A payment succeeds or fails.
+- Someone comments on a public movie.
+
+Support email notifications where configured.
+
+## 31. CUSTOMER SUPPORT
+
+Build:
+- Help center.
+- Searchable FAQs.
+- Contact form.
+- Support ticket system.
+- Ticket status.
+- Admin responses.
+- Troubleshooting guides.
+- AI support assistant with escalation to human support.
+
+## 32. SEO AND MARKETING
+
+Implement:
+- SEO-friendly public pages.
+- Page titles.
+- Meta descriptions.
+- Open Graph images.
+- Social sharing previews.
+- Sitemap.
+- Robots.txt.
+- Structured data where appropriate.
+- Fast page loading.
+- Analytics integration with privacy controls.
+
+Do not index private dashboards, private projects, or account pages.
+
+## 33. TESTING AND QUALITY ASSURANCE
+
+Create:
+- Unit tests.
+- Integration tests.
+- API tests.
+- Authentication tests.
+- Payment webhook tests.
+- Permission tests.
+- Generation workflow tests.
+- Queue tests.
+- Media processing tests.
+- Export tests.
+- Responsive UI tests.
+- End-to-end tests.
+
+Test the complete workflow:
+
+1. Register a new user.
+2. Log in.
+3. Create a movie project.
+4. Generate a script.
+5. Generate characters.
+6. Generate storyboards.
+7. Submit a real video-generation request.
+8. Retrieve a completed clip.
+9. Add clips to a timeline.
+10. Render a final video.
+11. Download the result.
+12. Verify credit transactions.
+13. Verify project ownership.
+
+Use mocked providers only in automated tests and clearly distinguish test mode from production mode.
+
+## 34. DEPLOYMENT AND INFRASTRUCTURE
+
+Prepare the application for deployment.
+
+Include:
+- Production environment configuration.
+- Dockerfiles.
+- Docker Compose for local development.
+- Database migrations.
+- Redis configuration.
+- Background workers.
+- Object storage configuration.
+- CDN configuration.
+- Environment variable documentation.
+- CI/CD workflow.
+- Health checks.
+- Logging.
+- Monitoring.
+- Error reporting.
+- Backup and restore instructions.
+
+The application must be deployable to an appropriate cloud platform.
+
+Document the GPU or provider-side compute requirements. Do not claim the application has deployed or is production-ready until deployment and verification have actually succeeded.
+
+## 35. ENVIRONMENT VARIABLES
+
+Create an `.env.example` file with documented placeholders for:
+
+- Database URL.
+- Redis URL.
+- Authentication secret.
+- OAuth credentials.
+- Language model API key.
+- Image generation API key.
+- Video generation API key.
+- Speech generation API key.
+- Speech recognition API key.
+- Music generation API key.
+- Object storage credentials.
+- CDN configuration.
+- Payment provider credentials.
+- Webhook secrets.
+- Email service credentials.
+- Application base URL.
+
+Never put real secrets in `.env.example`.
+
+Validate required environment variables during startup and show helpful configuration errors.
+
+## 36. REQUIRED USER EXPERIENCE
+
+Every important button must perform its intended action.
+
+Examples:
+
+- Create Movie opens the real movie creation workflow.
+- Generate Script calls the configured language model.
+- Generate Character calls the configured image service when image generation is requested.
+- Generate Video submits a real provider job.
+- Preview opens the actual generated media.
+- Save Project persists changes in the database.
+- Export Movie starts the real rendering pipeline.
+- Download retrieves the authorized completed export.
+- Upgrade Plan opens a real checkout flow.
+- Admin actions perform authorized backend operations.
+
+Show progress, errors, success messages, and empty states.
+
+If a feature is not connected to a real service, clearly label it as unavailable, not configured, or coming soon. Do not make a fake button appear functional.
+
+## 37. DEVELOPMENT ROADMAP
+
+Build CineGen AI in phases.
+
+### Phase 1 — Real MVP
+
+Build:
+- Responsive website.
+- Authentication.
+- User dashboard.
+- Project creation.
+- AI prompt assistant.
+- Story and screenplay generation.
+- Character creation.
+- Scene breakdown.
+- Storyboard generation.
+- Real video-provider integration.
+- Background job queue.
+- Media storage.
+- Basic video timeline.
+- FFmpeg rendering.
+- MP4 export.
+- Credit tracking.
+- Basic admin dashboard.
+
+The MVP must successfully create and export a real short movie using connected AI services.
+
+### Phase 2 — Advanced Production
+
+Add:
+- Character consistency improvements.
+- Image-to-video.
+- Advanced scene controls.
+- AI voices.
+- Music generation.
+- Sound effects.
+- Subtitles.
+- Translation.
+- Advanced editor.
+- Trailer generator.
+- Thumbnail generator.
+
+### Phase 3 — Commercial Platform
+
+Add:
+- Subscriptions.
+- Payment integrations.
+- Community.
+- Public movie gallery.
+- Creator profiles.
+- Collaboration.
+- Team accounts.
+- Advanced analytics.
+- Coupons.
+- Enterprise features.
+
+### Phase 4 — Long-Form Production
+
+Add:
+- Multi-act film planning.
+- Long-form screenplay management.
+- Scene dependency management.
+- Character continuity checks.
+- Large production queues.
+- Resumable generation.
+- Advanced editing.
+- Distributed rendering.
+- Long-form export workflows.
+
+Only enable long-form production when provider limits, budgets, storage, generation quality, and rendering capacity support it.
+
+## 38. FINAL INSTRUCTIONS FOR GOOGLE AI STUDIO
+
+Act as a senior full-stack engineer, AI application architect, product designer, database architect, and DevOps engineer.
+
+First inspect the current project and its existing files. Preserve working code and improve it instead of unnecessarily replacing everything.
+
+Then:
+
+1. Create a clear system architecture.
+2. Create the frontend and backend project structure.
+3. Define the database schema.
+4. Implement authentication.
+5. Build the responsive UI.
+6. Implement real API routes.
+7. Connect real AI providers.
+8. Implement background generation jobs.
+9. Implement media storage.
+10. Implement the editing and rendering pipeline.
+11. Implement subscriptions and credits.
+12. Build the admin dashboard.
+13. Add testing and deployment documentation.
+
+Write clean, modular, reusable, maintainable TypeScript and Python code where appropriate.
+
+Use strong typing, input validation, secure error handling, and clear documentation.
+
+Do not place the entire application in one file.
+
+Do not use fake data as a substitute for backend functionality.
+
+Do not simulate successful AI generation, payment, video rendering, or file downloads.
+
+If an API key or external account is missing, build the correct integration interface, document the exact setup required, and show a clear configuration status. Continue implementing other parts that can work without that integration.
+
+Prioritize a working end-to-end MVP before adding every advanced feature.
+
+At the end, provide:
+- Implemented features.
+- Features requiring API credentials.
+- Features not yet implemented.
+- Database setup instructions.
+- Local development instructions.
+- Deployment instructions.
+- Testing results.
+- Known limitations.
+- Estimated external service costs and usage considerations where provider pricing is available.
+
+**FINAL PRODUCT GOAL**
+
+CineGen AI must become a real, scalable AI movie production platform where users can turn ideas into stories, scripts, characters, cinematic scenes, voiceovers, music, edited videos, and downloadable movies through a professional, secure, and easy-to-use application.
+
+Build the actual application, not just a visual demonstration.

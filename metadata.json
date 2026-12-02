@@ -1,0 +1,6 @@
+{
+  "name": "CineGen AI",
+  "description": "Imagine. Create. Direct. Full-stack AI movie creation studio for turning text ideas into stories, screenplays, characters, storyboards, cinematic scenes, voiceovers, music, and edited films.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
